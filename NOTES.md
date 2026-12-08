@@ -1,5 +1,5 @@
-## PLC 1.0.9
+## Torus Player 1.0.10
 
-The first release on torusapps.com. PLC (Private Video Client) is a private video and audio player for almost every format, with a local library, two subtitle lines, offline subtitles from speech, casting to TVs and browsers, Android TV and watch companions, and an encrypted vault. No account, no adverts and no tracking.
+PLC is now called Torus Player. The new name shows on your home screen and throughout the app; "Private Video Client" stays as its tagline. Nothing else has changed: same features, same blue cone icon, and it updates over your existing PLC install with your library, settings and vault kept.
 
-Download PLC.apk below, or from https://torusapps.com/plc/
+Download TorusPlayer.apk below, or from https://torusapps.com/plc/
