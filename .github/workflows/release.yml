@@ -19,6 +19,6 @@ jobs:
       - name: Check the file
         run: sha256sum -c SHA256SUMS
       - name: Publish the release
-        run: gh release create "v${{ inputs.version }}" PLC.apk --target main --title "PLC ${{ inputs.version }}" --notes-file NOTES.md
+        run: gh release create "v${{ inputs.version }}" TorusPlayer.apk --target main --title "Torus Player ${{ inputs.version }}" --notes-file NOTES.md
         env:
           GH_TOKEN: ${{ github.token }}
