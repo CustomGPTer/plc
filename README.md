@@ -12,14 +12,36 @@
 
 Torus Player (Private Video Client, formerly PLC) plays almost any video or audio file, with a local library, two subtitle lines, offline subtitles made from speech on your phone, casting to TVs and browsers, Android TV and watch companions, and an encrypted vault behind your phone's lock. No account, no adverts and no tracking, and nothing goes online until you choose.
 
-- MP4, MKV, AVI, MOV, WebM and many more, with audio and subtitle tracks, speed, aspect, equaliser, bookmarks and picture-in-picture
-- A local video and audio library, favourites and playlists, kept on your phone
-- Two subtitle lines at once, and offline subtitles made from speech on your phone
-- Cast to TVs on your Wi-Fi, share a temporary encrypted link to a browser, and Android TV and watch companions
-- An encrypted vault that opens only with your phone's own lock
-- No account, no adverts, no tracking; internet streams stay off until you turn them on
+### Playback
 
-> **Please read before you download:** Some uses of Torus Player can break the law. [What the law says](https://torusapps.com/law/#plc).
+- **Almost any format:** Hardware decoding with an automatic software retry, plus a compatibility player for awkward files.
+- **Full control:** Audio and subtitle tracks, speed, aspect ratio, audio and subtitle delay, an equaliser, bookmarks and resume points.
+- **Picture options:** Vivid, cinema and low-light profiles, sharper scaling, detail enhancement and deinterlacing.
+- **Background and picture-in-picture:** Keep the sound playing when you leave a video, or float it over other apps.
+
+### Library
+
+- **Video and audio tabs:** Sorted by name, length or size, with filters for HD, Full HD and 4K and your own excluded folders.
+- **Your collections:** Continue watching, favourites and playlists, kept on your phone.
+- **Your own servers:** Browse your own Jellyfin or Plex server, M3U playlists and an optional XMLTV programme guide, once internet streams are on.
+
+### Subtitles
+
+- **Two subtitle lines:** Show two subtitle files at once, each with its own size and position, ideal for learning a language.
+- **Subtitles from speech, offline:** Make subtitles in the original language, or an English translation, on your phone with an optional speech model. No microphone and no cloud.
+- **Export:** Save the subtitles you make as an SRT file.
+
+### Casting and companions
+
+- **Cast to a TV:** Send media to compatible TVs and speakers on your Wi-Fi.
+- **Share to a browser:** A temporary, encrypted link lets a laptop or TV browser watch with you. Picture only by default, sound if you choose.
+- **Android TV and watch:** Install Torus Player on an Android TV to play what you send it, or on a watch to use it as a remote.
+
+### Privacy
+
+- **Encrypted vault:** Keep chosen videos in an encrypted vault that opens only with your phone's PIN, pattern or fingerprint.
+- **Private playback:** Watch without adding anything to your history, bookmarks or resume points.
+- **Clear it all:** Clear history and bookmarks whenever you like.
 
 ## Download the Torus Player APK
 
